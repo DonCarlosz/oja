@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: oja-solana-desk
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: COINGECKO_API_BASE_URL
+        value: https://pro-api.coingecko.com/api/v3
+      - key: SOLANA_RPC_URL
+        value: https://api.devnet.solana.com
+      - key: TALVO_PUBLIC_URL
+        value: https://talvo-pay.onrender.com
+      - key: NCHEDO_PUBLIC_URL
+        value: https://nchedo-solana-agent.onrender.com
+      - key: EFUA_PUBLIC_URL
+        value: https://efua-solana-observatory.onrender.com

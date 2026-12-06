@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ojaBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="52%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="ojaRing" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
+    </linearGradient>
+    <linearGradient id="ojaBar" x1="20" y1="22" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5B4FC"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#ojaBg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+  <!-- Architectural Market Aperture Ring (O-Monogram) -->
+  <path d="M32 13C21.507 13 13 21.507 13 32C13 42.493 21.507 51 32 51C42.493 51 51 42.493 51 32" stroke="url(#ojaRing)" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Precision Quant Orderbook / Candlestick Bars -->
+  <rect x="23" y="33" width="4.4" height="9" rx="2.2" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="30" y="27" width="4.4" height="15" rx="2.2" fill="#FFFFFF"/>
+  <rect x="37" y="21" width="4.4" height="21" rx="2.2" fill="url(#ojaBar)"/>
+  <!-- Rising Signal Apex -->
+  <circle cx="48.5" cy="17.5" r="3.4" fill="#34D399"/>
+</svg>

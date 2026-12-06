@@ -1,0 +1,13 @@
+# Never commit real API keys!
+.env
+.env.local
+.env.*.local
+!.env.example
+
+node_modules/
+dist/
+data/
+.vercel/
+*.log
+.DS_Store
+Thumbs.db
