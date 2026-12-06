@@ -17,16 +17,9 @@ Built for **Track 1: Trading & Financial Markets with CoinGecko Data** at the Co
 
 ---
 
-## Screenshots
+## Screenshot
 
-### Desk 01: Survivorship-Free Solana DEX Strategy Backtester & Efua Calibration
 ![Oja Survivorship-Free DEX Backtester](./docs/screenshots/backtester.png)
-
-### Desk 02: Tokenized Stock (RWA) Spread, Safe Max Trade Size & Solana LP Fees vs. IL
-![Oja RWA Basis and Solana LP Planner](./docs/screenshots/rwa-lp-planner.png)
-
-### Desk 03: Wallet Hidden-Slippage Execution Quality Audit & Paper Trade Desk
-![Oja Wallet Hidden-Slippage Execution Audit](./docs/screenshots/slippage-audit.png)
 
 ---
 
