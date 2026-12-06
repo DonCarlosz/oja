@@ -8,10 +8,10 @@ Built for **Track 1: Trading & Financial Markets with CoinGecko Data** at the Co
 
 ## Live Production URLs
 
-- **Web App (Render HTTPS):** https://oja-solana-desk.onrender.com *(deploying)*
-- **Health Check:** `GET /api/health`
-- **Live RWA Basis & LP Endpoint:** `GET /api/rwa-lp?asset=nvidia&orderUsd=10000&lpDays=30`
-- **Active Trader Discovery:** `GET /api/slippage/sample-traders`
+- **Web App (Render HTTPS):** https://oja-solana-desk.onrender.com
+- **Health Check:** https://oja-solana-desk.onrender.com/api/health
+- **Live RWA Basis & LP Endpoint:** https://oja-solana-desk.onrender.com/api/rwa-lp?asset=nvidia&orderUsd=10000&lpDays=30
+- **Active Trader Discovery:** https://oja-solana-desk.onrender.com/api/slippage/sample-traders
 
 > Render Free tier instances spin down after 15 minutes of inactivity and take ~30 seconds to wake on the first visit.
 
