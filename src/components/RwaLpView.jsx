@@ -132,7 +132,7 @@ export function RwaLpView({
               type="number"
               min="100"
               max="1000000"
-              step="500"
+              step="any"
               value={orderUsd}
               onChange={(e) => setOrderUsd(e.target.value)}
               className="mt-1.5 w-full rounded border border-[#D7D3C8] bg-white px-3 py-1.5 font-mono text-xs font-bold text-[#18181B] focus:border-[#18181B] focus:outline-none"

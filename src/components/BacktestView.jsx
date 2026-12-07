@@ -231,7 +231,7 @@ export function BacktestView({
               type="number"
               min="100"
               max="100000"
-              step="100"
+              step="any"
               value={positionUsd}
               onChange={(e) => setPositionUsd(e.target.value)}
               className="mt-1 w-full rounded border border-[#D7D3C8] bg-[#FAF9F5] px-3 py-2 font-mono text-xs font-bold text-[#18181B] focus:border-[#18181B] focus:bg-white focus:outline-none"
@@ -287,7 +287,7 @@ export function BacktestView({
               type="number"
               min="0"
               max="10000000"
-              step="5000"
+              step="any"
               value={minLiquidityUsd}
               onChange={(e) => setMinLiquidityUsd(e.target.value)}
               className="mt-1 w-full rounded border border-[#D7D3C8] bg-[#FAF9F5] px-3 py-2 font-mono text-xs font-bold text-[#18181B] focus:border-[#18181B] focus:bg-white focus:outline-none"

@@ -536,7 +536,7 @@ export function SlippageAndPaperView({
             type="number"
             min="50"
             max="1000000"
-            step="50"
+            step="any"
             disabled={!isWalletConnected}
             value={paperSizeUsd}
             onChange={(e) => setPaperSizeUsd(e.target.value)}
