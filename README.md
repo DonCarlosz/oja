@@ -43,20 +43,24 @@ Built for **Track 1: Trading & Financial Markets with CoinGecko Data** at the Co
 
 ---
 
-## CoinGecko API Endpoints Used (Server-Side Proxy Only)
+## How CoinGecko API Is Used
 
-- `/onchain/pools/megafilter`
-- `/onchain/networks/solana/tokens/{address}/pools`
-- `/onchain/networks/solana/tokens/{address}/trades`
-- `/onchain/networks/solana/pools/{pool_address}/ohlcv/{timeframe}`
-- `/onchain/networks/solana/wallets/{address}/trades`
-- `/onchain/wallets/{address}/pnl`
-- `/onchain/simple/networks/solana/token_price/{addresses}`
-- `/rwas/{id}/tickers?depth=true&dex_pair_format=symbol`
-- `/rwas/issuers/list` and `/rwas/issuers/{id}`
-- `/simple/price`
+All CoinGecko Pro API requests run strictly **server-side** through the Express proxy (`server/qelvo/cgClient.js`) with TTL caching, in-flight coalescing, and clickable API provenance. `COINGECKO_API_KEY` is never exposed to browser code or `dist/`.
 
-All API keys stay strictly on the Express backend (`COINGECKO_API_KEY` is never exposed to browser code or `dist/`).
+- `GET /onchain/pools/megafilter`: Queries surviving and thin/collapsed Solana launchpad pools to build survivorship-free backtest cohorts.
+- `GET /onchain/networks/solana/pools/{pool_address}/ohlcv/{timeframe}`: Hourly OHLCV candles powering backtest entry/exit simulation, realized 7-day volatility & Impermanent Loss (IL) math, and fill-time execution midpoint benchmarking.
+- `GET /rwas/{id}/tickers?depth=true&dex_pair_format=symbol`, `/rwas/issuers/list`, and `/rwas/issuers/{id}`: Global CEX/DEX reference pricing, 2% orderbook depth, and regulated RWA issuer verification for Solana tokenized equities (`NVDAx`, `TSLAx`, `AAPLx`, `SPYx`).
+- `GET /onchain/networks/solana/tokens/{address}/pools` and `/onchain/simple/networks/solana/token_price/{addresses}`: Live Solana DEX pool reserves, 24h volume, fee tiers, and live mark-to-market prices for the Paper Trade Desk.
+- `GET /onchain/networks/solana/tokens/{address}/trades`, `/onchain/networks/solana/wallets/{address}/trades`, and `/onchain/wallets/{address}/pnl`: Live active Solana trader discovery and historical wallet swap fills for the Hidden-Slippage Execution Audit.
+- `GET /simple/price`: Reference spot pricing for major crypto pairs (`SOL`, `BONK`, `JUP`).
+
+---
+
+## How Solana Is Used
+
+- **Solana DEX & RWA Pool Analytics:** Compares real liquidity depth, basis spreads, constant-product 1% price-impact ceilings, and LP net yields across Solana venues (**Raydium CLMM/AMM**, **Orca**, and **Meteora**) for both SPL crypto pairs and Solana xStocks.
+- **Solana Wallet Connection & Guarded Actions:** Connects natively to Phantom, Solflare, and Backpack wallets to unlock custom wallet slippage audits and persistent live mark-to-market paper trading.
+- **On-Chain Solana Devnet SPL Memo Proof Anchoring:** Builds real `@solana/web3.js` 0-SOL SPL Memo transactions (`server/solanaDeskTx.js`) signed by the user's Devnet wallet and verified against Solana Devnet RPC (`getSignatureStatuses`), returning permanent clickable **Solscan Devnet** and **Solana Explorer** receipts for backtest and slippage audit summaries.
 
 ---
 
