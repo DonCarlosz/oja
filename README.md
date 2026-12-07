@@ -17,9 +17,11 @@ Built for **Track 1: Trading & Financial Markets with CoinGecko Data** at the Co
 
 ---
 
-## Screenshot
+## Screenshots
 
 ![Oja Survivorship-Free DEX Backtester](./docs/screenshots/backtester.png)
+
+![Oja RWA Basis and Solana LP Planner](./docs/screenshots/rwa-lp-planner.png)
 
 ---
 
