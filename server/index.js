@@ -134,7 +134,7 @@ app.get('/api/slippage/wallet/:address', heavyLimiter, async (req, res) => {
   }
 });
 
-// Paper Trade Desk (Mark-to-Market live CoinGecko pricing, explicitly paper-trading compliant for Track 1)
+// Paper Trade Desk (Mark-to-Market live CoinGecko pricing, explicitly paper-trading compliant for the Trading & Financial Markets track)
 app.get('/api/paper-trades', async (req, res) => {
   try {
     const filterWallet = req.query.wallet ? assertValidSolanaAddress(req.query.wallet, 'wallet') : '';

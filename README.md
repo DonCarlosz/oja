@@ -2,7 +2,7 @@
 
 **Survivorship-Free Solana DEX Strategy Backtester, Tokenized Stock (RWA) Spread & LP Risk Planner, and Wallet Hidden-Slippage Execution Audit.**
 
-Built fresh for **Track 1: Trading & Financial Markets with CoinGecko Data** at the **CoinGecko x Superteam "Long Tail" Hackathon** on Solana.
+Built fresh for **Trading & Financial Markets with CoinGecko Data** at the **CoinGecko x Superteam "Long Tail" Hackathon** on Solana.
 
 - **Live Production App (Render HTTPS):** https://oja-solana-desk.onrender.com
 - **Demo Video (YouTube):** https://youtu.be/Hj7e_JYxtY8
